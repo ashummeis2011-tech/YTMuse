@@ -1,6 +1,6 @@
 <div align="center">
   <img src="assets/icon/icon.png" alt="ytm-rs app icon" width="96">
-  <h1>ytm-rs</h1>
+  <h1>YTMuse</h1>
   <p><strong>YouTube Music in a fast, native desktop app.</strong></p>
   <p>Built in Rust with egui and rodio. No Electron, no browser-based player, and around 130 MB of memory while playing.</p>
 
